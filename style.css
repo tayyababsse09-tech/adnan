@@ -1,7 +1,7 @@
 :root {
-      --bg-page: #FBF7EC;
+      --bg-page: #F7F1E5;
       --bg-surface: #FFFCF5;
-      --bg-warm: #F2E6C7;
+      --bg-warm: #F0E3CA;
       --bg-dark: #2C2115;
       --text-main: #2D2419;
       --text-muted: #75664D;
@@ -21,9 +21,9 @@
       --radius-md: 14px;
       --radius-lg: 22px;
       --transition: all 0.25s ease;
-      --glass: rgba(255, 252, 245, 0.9);
-      --glass-border: rgba(139, 100, 31, 0.22);
-      --page-glow: radial-gradient(ellipse at 12% 8%, rgba(255, 239, 177, 0.42), transparent 35%), radial-gradient(ellipse at 88% 28%, rgba(255, 246, 204, 0.38), transparent 38%), linear-gradient(135deg, #E8C65E 0%, #F3D982 48%, #E4BD50 100%);
+      --glass: rgba(255, 250, 239, 0.74);
+      --glass-border: rgba(255, 255, 255, 0.58);
+      --page-glow: radial-gradient(ellipse at 16% 8%, rgba(255, 248, 226, 0.62), transparent 30%), radial-gradient(ellipse at 86% 30%, rgba(207, 165, 86, 0.2), transparent 38%), linear-gradient(118deg, transparent 0%, rgba(255, 255, 255, 0.18) 24%, transparent 43%, rgba(255, 255, 255, 0.12) 63%, transparent 79%), linear-gradient(135deg, #C9A257 0%, #E7CC93 48%, #BF9141 100%);
       --spotlight: rgba(199, 154, 59, 0.2);
     }
 
@@ -1746,13 +1746,23 @@
     .product-card,
     .article-card,
     .review-card {
-      border-color: rgba(139, 100, 31, 0.2);
+      background: var(--glass);
+      border-color: var(--glass-border);
     }
 
     .category-card:hover,
     .product-card:hover,
     .article-card:hover {
       box-shadow: var(--shadow-md);
+    }
+
+    .category-card,
+    .article-card,
+    .review-card,
+    .review-form,
+    .custom-card {
+      backdrop-filter: blur(12px) saturate(135%);
+      -webkit-backdrop-filter: blur(12px) saturate(135%);
     }
 
     .btn-primary,
