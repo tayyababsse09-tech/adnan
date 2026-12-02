@@ -148,6 +148,7 @@
       width: 84px;
       height: 84px;
       object-fit: contain;
+      background-color: transparent;
       filter: drop-shadow(0 5px 12px rgba(110, 75, 12, 0.2));
     }
 
