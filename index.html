@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Buy handcrafted solid wood sofas, bedroom beds and dining sets from Adnan Wood Furniture. Custom sizes and WhatsApp orders available." />
+  <meta name="keywords" content="wood furniture, sofas Pakistan, bedroom beds, dining sets, solid wood furniture, Adnan Wood Furniture" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Adnan Wood Furniture" />
+  <meta property="og:description" content="Premium solid wood sofas, beds and dining furniture." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FBF7EC" id="themeColorMeta" />
+  <title>Adnan Wood Furniture — Solid Wood Furniture Store</title>
+  
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+  <link rel="apple-touch-icon" href="favicon.svg?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FurnitureStore",
+    "name": "Adnan Wood Furniture",
+    "telephone": "+923002999077",
+    "description": "Handcrafted solid wood sofas, bedroom beds and dining furniture.",
+    "priceRange": "PKR"
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <span data-i18n="announcementCraft">Handcrafted Solid Sheesham &amp; Walnut</span> • <span data-i18n="announcementDelivery">Free Delivery on Orders Above</span> <span>PKR 75,000</span> <span data-i18n="announcementCities">Across Major Cities</span>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <!-- ADNAN WOOD FURNITURE LOGO -->
+        <a href="#" class="brand-logo" aria-label="Adnan Wood Furniture Home" data-i18n-aria-label="homeLogo">
+        <img class="brand-logo-mark" src="logo-transparent.png?v=3" alt="Adnan Wood Furniture" data-i18n-alt="logoAlt" width="84" height="84" />
+        </a>
+
+        <!-- Actions -->
+        <div class="header-actions">
+          <label class="language-label" for="languageSelect" data-i18n="languageLabel">Language</label>
+          <select id="languageSelect" class="language-select" aria-label="Select language" data-i18n-aria-label="selectLanguage">
+            <option value="en">English</option>
+            <option value="ur">اردو</option>
+            <option value="ar">العربية</option>
+          </select>
+          <button id="themeToggle" class="icon-btn theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">🌙</button>
+          <a href="#custom-order" class="icon-btn" data-i18n="customOrder">Custom Order</a>
+          <button id="openCartBtn" class="icon-btn" aria-label="Open shopping cart" data-i18n-aria-label="openCart">
+            <span>🛒 <span data-i18n="cart">Cart</span></span>
+            <span id="cartCount" class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Nav -->
+    <nav class="nav-bar" aria-label="Main Categories" data-i18n-aria-label="mainCategories">
+      <div class="container">
+        <ul class="nav-list" id="navCategoryList">
+          <li><a href="#catalog" class="nav-link active" data-category="All" data-i18n="categoryAll">All Furniture</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="Sofas" data-i18n="categorySofas">Sofas &amp; Lounges</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="Beds" data-i18n="categoryBeds">Bedroom &amp; Beds</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="Dining" data-i18n="categoryDining">Dining Sets</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="Chairs" data-i18n="categoryChairs">Chairs</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="Tables" data-i18n="categoryTables">Tables</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="Jhola" data-i18n="categoryJhola">Jhola</a></li>
+          <li><a href="#catalog" class="nav-link" data-category="Other" data-i18n="categoryOther">Other</a></li>
+          <li><a href="#custom-order" class="nav-link" data-i18n="bespokeCraft">Bespoke Craft</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow" data-i18n="heroEyebrow">Adnan Wood Furniture • Est. Craftsmanship</div>
+        <h1 data-i18n="heroTitle">Timeless Solid Wood Furniture for Modern Living</h1>
+        <p data-i18n="heroDescription">
+          Discover kiln-dried Sheesham, Ash, and Walnut furniture crafted for lasting durability,
+          warm aesthetics, and everyday comfort across your home.
+        </p>
+        <div class="hero-btns">
+          <a href="#catalog" class="btn-primary" data-i18n="shopCollection">Shop Collection</a>
+          <a href="#custom-order" class="btn-outline" data-i18n="requestCustomSize">Request Custom Size</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">🪵</div>
+          <div>
+            <strong data-i18n="trustWoodTitle">100% Solid Seasoned Wood</strong>
+            <span data-i18n="trustWoodDescription">Treated &amp; kiln-dried timber</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">🛡️</div>
+          <div>
+            <strong data-i18n="trustWarrantyTitle">5-Year Structural Warranty</strong>
+            <span data-i18n="trustWarrantyDescription">Built for generations of use</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">📐</div>
+          <div>
+            <strong data-i18n="trustCustomTitle">Made-to-Measure</strong>
+            <span data-i18n="trustCustomDescription">Custom dimensions &amp; polish</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">🚚</div>
+          <div>
+            <strong data-i18n="trustDeliveryTitle">Safe Doorstep Delivery</strong>
+            <span data-i18n="trustDeliveryDescription">Careful transit &amp; placement</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shop by Category -->
+  <section id="categories">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag" data-i18n="curatedDepartments">Curated Departments</div>
+          <h2 class="section-title" data-i18n="shopByCategory">Shop by Category</h2>
+        </div>
+        <p class="section-sub" data-i18n="categoryDescription">Explore signature wood pieces tailored for living rooms, bedrooms, dining spaces, and work corners.</p>
+      </div>
+
+      <div class="category-grid" id="categoryGrid"></div>
+
+      <div class="collection-sliders" aria-label="Furniture collection slides" data-i18n-aria-label="collectionSlides">
+        <div class="collection-slider" data-category="Sofas">
+          <div class="collection-slide active"><img src="white-set.jpeg" alt="White 5-seater sofa set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="L-shape.jpeg" alt="Blue L-shape sofa" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="double-bazu.jpeg" alt="Classic beige sofa set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="gody.jpeg" alt="Blue premium sofa set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-overlay"><strong data-i18n="categorySofas">Sofas &amp; Lounges</strong><span data-i18n="sofaCollectionDescription">Comfortable seating with handcrafted solid wood frames.</span></div>
+          <div class="collection-dots"></div>
+        </div>
+
+        <div class="collection-slider" data-category="Beds">
+          <div class="collection-slide active"><img src="Mehhob-bed.jpeg" alt="Royal Mehhob bed" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="apple-bed.jpeg" alt="Apple bedroom bed" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="bay.jpeg" alt="Bay bedroom set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="blackberry.jpeg" alt="Blackberry bedroom set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-overlay"><strong data-i18n="categoryBeds">Bedroom &amp; Beds</strong><span data-i18n="bedCollectionDescription">Royal carving, strong frames and complete bedroom sets.</span></div>
+          <div class="collection-dots"></div>
+        </div>
+
+        <div class="collection-slider" data-category="Dining">
+          <div class="collection-slide active"><img src="chanyot-dining.jpeg" alt="Chanyot wood dining set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="akhroot-dining.jpeg" alt="Walnut dining set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="4chairs-dining.jpeg" alt="Four chair dining set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-slide"><img src="8chair-fiberdining.jpeg" alt="Eight chair dining set" width="800" height="600" loading="lazy" decoding="async" /></div>
+          <div class="collection-overlay"><strong data-i18n="categoryDining">Dining Sets</strong><span data-i18n="diningCollectionDescription">Elegant dining tables and chairs made for family gatherings.</span></div>
+          <div class="collection-dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section id="catalog" style="padding-top: 16px;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag" data-i18n="featuredCatalog">Featured Catalog</div>
+          <h2 class="section-title" id="catalogHeading">All Solid Wood Furniture</h2>
+        </div>
+        <p class="section-sub" id="resultCount">Showing 8 handcrafted pieces</p>
+      </div>
+
+      <div class="filter-toolbar">
+        <div class="filter-pills" id="filterPills">
+          <button class="pill-btn active" data-category="All" data-i18n="categoryAllShort">All</button>
+          <button class="pill-btn" data-category="Sofas" data-i18n="categorySofasShort">Sofas</button>
+          <button class="pill-btn" data-category="Beds" data-i18n="categoryBedsShort">Beds</button>
+          <button class="pill-btn" data-category="Dining" data-i18n="categoryDiningShort">Dining</button>
+          <button class="pill-btn" data-category="Chairs" data-i18n="categoryChairs">Chairs</button>
+          <button class="pill-btn" data-category="Tables" data-i18n="categoryTables">Tables</button>
+          <button class="pill-btn" data-category="Jhola" data-i18n="categoryJhola">Jhola</button>
+          <button class="pill-btn" data-category="Other" data-i18n="categoryOther">Other</button>
+        </div>
+
+        <div class="sort-wrap">
+          <label for="sortSelect" data-i18n="sortBy">Sort by:</label>
+          <select id="sortSelect" class="sort-select">
+            <option value="featured" data-i18n="sortFeatured">Featured</option>
+            <option value="price-asc" data-i18n="sortPriceAsc">Price: Low to High</option>
+            <option value="price-desc" data-i18n="sortPriceDesc">Price: High to Low</option>
+            <option value="name-asc" data-i18n="sortNameAsc">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship Story -->
+  <section class="craft-banner" id="craftsmanship">
+    <div class="container">
+      <div class="craft-grid">
+        <div class="craft-images">
+          <img src="highbig-chair.jpeg" alt="Handcrafted wooden chair detail" width="800" height="600" loading="lazy" decoding="async" />
+          <img src="Mehhob-bed.jpeg" alt="Warm wooden interior furniture" width="800" height="600" loading="lazy" decoding="async" />
+        </div>
+        <div>
+          <div class="section-tag" data-i18n="whyUs">Why Adnan Wood Furniture</div>
+          <h2 class="section-title" data-i18n="craftTitle">Honest Timber, Joinery That Lasts</h2>
+          <p data-i18n="craftDescription" style="color: var(--text-muted); margin-top: 12px; font-size: 15px;">
+            At <strong>Adnan Wood Furniture</strong>, every piece starts with carefully selected natural timber.
+            Our joiners focus on strong mortise-and-tenon construction, smooth hand-rubbed finishes,
+            and clean silhouettes that fit both classic and contemporary homes.
+          </p>
+          <ul class="craft-features">
+            <li data-i18n="craftFeatureGrain"><span class="dot"></span> Natural grain variations celebrated in every slab</li>
+            <li data-i18n="craftFeatureFinish"><span class="dot"></span> Choice of Walnut, Honey Teak, Dark Espresso, or Natural Matte polish</li>
+            <li data-i18n="craftFeatureUpholstery"><span class="dot"></span> High-density foam &amp; breathable linen/velvet upholstery options</li>
+          </ul>
+          <a href="#custom-order" class="btn-primary" data-i18n="startCustomRequest">Start a Custom Request</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Furniture Guides -->
+  <section id="furniture-guides" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag" data-i18n="furnitureJournal">Furniture Journal</div>
+          <h2 class="section-title" data-i18n="articlesTitle">Articles &amp; Buying Guides</h2>
+        </div>
+        <p class="section-sub" data-i18n="articlesDescription">Practical advice for choosing, styling, and caring for handcrafted solid wood furniture.</p>
+      </div>
+
+      <div class="articles-grid">
+        <article class="article-card">
+          <div class="article-image"><img src="Mehhob-bed.jpeg" alt="Choosing a solid wood bed" width="800" height="500" loading="lazy" decoding="async" /></div>
+          <div class="article-body">
+            <span class="article-kicker" data-i18n="bedroomGuide">Bedroom Guide</span>
+            <h3 data-i18n="bedGuideTitle">How to Choose the Right Bed Size</h3>
+            <p data-i18n="bedGuideSummary">Measure your room, compare bed proportions, and select a strong frame that remains comfortable for years.</p>
+            <button class="read-more-btn" type="button" data-article="bed-guide" data-i18n="readMore">Read More</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-image"><img src="chanyot-dining.jpeg" alt="Solid wood dining furniture" width="800" height="500" loading="lazy" decoding="async" /></div>
+          <div class="article-body">
+            <span class="article-kicker" data-i18n="diningGuide">Dining Guide</span>
+            <h3 data-i18n="diningGuideTitle">Complete Guide to Dining Table Sizes</h3>
+            <p data-i18n="diningGuideSummary">Learn how to calculate chair spacing, walkway clearance, and the ideal table size for family dining.</p>
+            <button class="read-more-btn" type="button" data-article="dining-guide" data-i18n="readMore">Read More</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-image"><img src="white-set.jpeg" alt="Maintaining solid wood furniture" width="800" height="500" loading="lazy" decoding="async" /></div>
+          <div class="article-body">
+            <span class="article-kicker" data-i18n="woodCare">Wood Care</span>
+            <h3 data-i18n="careGuideTitle">Caring for Solid Wood at Home</h3>
+            <p data-i18n="careGuideSummary">Simple polish, placement, humidity, and cleaning habits that protect natural wood and upholstery.</p>
+            <button class="read-more-btn" type="button" data-article="care-guide" data-i18n="readMore">Read More</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Order Form -->
+  <section id="custom-order">
+    <div class="container">
+      <div class="custom-card">
+        <div>
+          <div class="section-tag" data-i18n="bespokeWoodwork">Bespoke Woodwork</div>
+          <h2 class="section-title" data-i18n="customOrderTitle">Need a Custom Size or Design?</h2>
+          <p data-i18n="customOrderDescription" style="color: var(--text-muted); margin-top: 12px; font-size: 14.5px;">
+            Have a specific room measurement, reference design, or preferred wood tone? Share your details
+            and our workshop team will prepare a tailored quote and timeline for you.
+          </p>
+          <div style="margin-top: 22px; display: grid; gap: 10px; font-size: 13.5px; color: var(--text-main);">
+            <div><strong data-i18n="workshopHours">Workshop Hours:</strong> Mon – Sat, 10:00 AM – 8:30 PM</div>
+            <div><strong data-i18n="phoneWhatsApp">Phone / WhatsApp:</strong> 03002999077</div>
+          </div>
+          <a class="whatsapp-btn" href="https://wa.me/923002999077?text=Assalam-o-Alaikum!%20I%20want%20to%20ask%20about%20a%20custom%20furniture%20order." target="_blank" rel="noopener noreferrer" style="margin-top:18px;">
+            <span data-i18n="contactWhatsApp">Contact on WhatsApp</span>
+          </a>
+        </div>
+
+        <form id="customOrderForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="custName" data-i18n="fullNameRequired">Full Name *</label>
+              <input id="custName" type="text" required placeholder="e.g. Bilal Ahmed" data-i18n-placeholder="namePlaceholder" />
+            </div>
+            <div class="form-group">
+              <label for="custPhone" data-i18n="phoneRequired">Phone / WhatsApp *</label>
+              <input id="custPhone" type="tel" required placeholder="03XX-XXXXXXX" data-i18n-placeholder="phonePlaceholder" />
+            </div>
+            <div class="form-group">
+              <label for="custCategory" data-i18n="furnitureType">Furniture Type</label>
+              <select id="custCategory">
+                <option data-i18n="sofaSectional">Sofa / Sectional</option>
+                <option data-i18n="bedSet">Bed Set</option>
+                <option data-i18n="diningTable">Dining Table</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="custWood" data-i18n="preferredFinish">Preferred Wood &amp; Finish</label>
+              <select id="custWood">
+                <option data-i18n="finishWalnut">Solid Sheesham — Walnut Finish</option>
+                <option data-i18n="finishHoneyTeak">Solid Sheesham — Honey Teak</option>
+                <option data-i18n="finishNaturalMatte">Ash Wood — Natural Matte</option>
+                <option data-i18n="finishEspresso">Dark Espresso Polish</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="custNotes" data-i18n="designNotes">Dimensions &amp; Design Notes</label>
+              <textarea id="custNotes" rows="3" placeholder="Share length x width x height, fabric color, or any design details..." data-i18n-placeholder="designNotesPlaceholder"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary" style="margin-top: 16px; width: 100%;" data-i18n="submitCustomInquiry">Submit Custom Inquiry</button>
+          <div id="customFormStatus" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag" data-i18n="verifiedBuyers">Verified Buyers</div>
+          <h2 class="section-title" data-i18n="reviewsTitle">Loved in Homes Across the Country</h2>
+        </div>
+      </div>
+
+      <div class="reviews-grid" id="reviewsGrid">
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="review-text" data-i18n="reviewOne">
+              “Ordered a 6-seater solid wood dining table and lounge chairs. The finish is rich, sturdy,
+              and looks even better in person than in photos.”
+            </p>
+          </div>
+          <div class="reviewer">
+            <strong>Zainab Tariq</strong>
+            <span data-i18n="diningBuyer">Dining Set Buyer</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="review-text" data-i18n="reviewTwo">
+              “The king bed frame has zero creak and serious weight to it. Adnan Wood Furniture kept us updated
+              from workshop polish to delivery.”
+            </p>
+          </div>
+          <div class="reviewer">
+            <strong>Hamza Siddiqui</strong>
+            <span data-i18n="bedBuyer">King Bed Buyer</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="review-text" data-i18n="reviewThree">
+              “Got a custom dining set made in walnut tone. Clean finishing and comfortable seating,
+              and great value for solid wood.”
+            </p>
+          </div>
+          <div class="reviewer">
+            <strong>Ayesha Khan</strong>
+            <span data-i18n="customOrderClient">Custom Order Client</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="review-form" id="reviewForm">
+        <div class="form-group">
+          <label for="reviewName" data-i18n="yourNameRequired">Your Name *</label>
+          <input id="reviewName" type="text" required placeholder="e.g. Ali Hassan" data-i18n-placeholder="reviewNamePlaceholder" />
+        </div>
+        <div class="form-group">
+          <label for="reviewRating" data-i18n="ratingRequired">Rating *</label>
+          <select id="reviewRating" required>
+            <option value="5" data-i18n="ratingFive">★★★★★ 5 Stars</option>
+            <option value="4" data-i18n="ratingFour">★★★★ 4 Stars</option>
+            <option value="3" data-i18n="ratingThree">★★★ 3 Stars</option>
+            <option value="2" data-i18n="ratingTwo">★★ 2 Stars</option>
+            <option value="1" data-i18n="ratingOne">★ 1 Star</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label for="reviewText" data-i18n="yourReviewRequired">Your Review *</label>
+          <textarea id="reviewText" rows="3" required placeholder="Share your furniture buying experience..." data-i18n-placeholder="reviewPlaceholder"></textarea>
+        </div>
+        <button type="submit" class="btn-primary full" style="width: 100%; margin-top: 2px;" data-i18n="submitReview">Submit Review</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#" class="brand-logo light" style="align-items: flex-start; text-align: left;">
+            <img class="brand-logo-mark" src="logo-transparent.png?v=3" alt="Adnan Wood Furniture" data-i18n-alt="logoAlt" width="84" height="84" />
+          </a>
+          <p>
+            Handcrafted solid wood furniture combining natural timber warmth, durable joinery, and timeless design.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerCategories">Categories</h4>
+          <ul>
+            <li><a href="#catalog" onclick="selectCategory('Sofas')" data-i18n="categorySofas">Sofas &amp; Lounges</a></li>
+            <li><a href="#catalog" onclick="selectCategory('Beds')" data-i18n="categoryBeds">Bedroom &amp; Beds</a></li>
+            <li><a href="#catalog" onclick="selectCategory('Dining')" data-i18n="footerDining">Dining Tables &amp; Chairs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="customerCare">Customer Care</h4>
+          <ul>
+            <li><a href="#custom-order" data-i18n="customInquiries">Custom Size Inquiries</a></li>
+            <li><a href="#craftsmanship" data-i18n="woodCareGuide">Wood Care &amp; Polish Guide</a></li>
+            <li><a href="#catalog" data-i18n="warrantyReturns">Warranty &amp; Returns</a></li>
+            <li><a href="#custom-order" data-i18n="deliveryInformation">Delivery Information</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="newsletterTitle">Join Our List</h4>
+          <p style="font-size: 13px; color: #C7B9A5;" data-i18n="newsletterDescription">Get updates on new solid wood arrivals and seasonal offers.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" required placeholder="Enter your email" aria-label="Email for newsletter" data-i18n-placeholder="emailPlaceholder" data-i18n-aria-label="emailForNewsletter" />
+            <button type="submit" class="btn-primary" style="padding: 10px 15px;" data-i18n="join">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow"></span> <span data-i18n="rightsReserved">Adnan Wood Furniture. All rights reserved.</span></span>
+        <span data-i18n="footerTagline">Crafted with Solid Wood • adanfurniture</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart" data-i18n-aria-label="shoppingCart">
+    <div class="drawer-header">
+      <h3 data-i18n="yourCart">Your Shopping Cart</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Close cart" data-i18n-aria-label="closeCart">✕</button>
+    </div>
+    <div class="shipping-progress" id="shippingProgress">
+      <span data-i18n="freeDeliveryAdd">Add items worth</span> <strong>PKR 75,000</strong> <span data-i18n="freeDeliveryFor">for free delivery</span>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer">
+      <div class="cart-subtotal">
+        <span data-i18n="subtotal">Subtotal</span>
+        <span id="cartSubtotal">PKR 0</span>
+      </div>
+      <button class="btn-primary" style="width: 100%;" id="checkoutBtn" data-i18n="checkout">Proceed to Order Inquiry</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="modal-grid">
+      <div class="modal-img">
+        <img id="qvImg" alt="" width="800" height="600" decoding="async" />
+      </div>
+      <div class="modal-info">
+        <button class="close-btn modal-close" id="closeQvBtn" aria-label="Close modal" data-i18n-aria-label="closeModal">✕</button>
+        <div>
+          <div class="product-meta" id="qvCategory"></div>
+          <h3 class="product-title" id="qvTitle" style="font-size: 26px;"></h3>
+          <div class="product-finish" id="qvFinish"></div>
+          <div class="product-price-row">
+            <span class="price-current" id="qvPrice" style="font-size: 20px;"></span>
+            <span class="price-old" id="qvOldPrice"></span>
+          </div>
+          <p id="qvDesc" style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 14px;"></p>
+          <p id="qvDims" style="font-size: 12.5px; color: var(--text-main); font-weight: 600;"></p>
+        </div>
+        <button class="btn-primary" id="qvAddBtn" style="width: 100%; margin-top: 18px;" data-i18n="addToCart">Add to Cart</button>
+        <a class="whatsapp-btn" id="qvWhatsApp" target="_blank" rel="noopener noreferrer" style="width:100%; margin-top:10px;" data-i18n="contactWhatsApp">Contact on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article Modal -->
+  <div class="modal article-modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle">
+    <button class="close-btn modal-close" id="closeArticleModal" aria-label="Close article" data-i18n-aria-label="closeArticle">✕</button>
+    <div class="article-modal-body">
+      <span class="article-kicker" id="articleModalKicker"></span>
+      <h2 id="articleModalTitle"></h2>
+      <p id="articleModalContent"></p>
+    </div>
+  </div>
+
+  <a href="tel:+923002999077" class="call-float" aria-label="Call Adnan Wood Furniture" data-i18n-aria-label="callStore">
+    <span aria-hidden="true">☎</span>
+    <span class="call-label" data-i18n="callNow">Call Now · 03002999077</span>
+  </a>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
