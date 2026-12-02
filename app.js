@@ -944,6 +944,12 @@ const CATEGORIES = [
       const dots = slider.querySelector(".collection-dots");
       let current = 0;
 
+      const showSlide = index => {
+        current = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => slide.classList.toggle("active", i === current));
+        dots.querySelectorAll("button").forEach((item, i) => item.classList.toggle("active", i === current));
+      };
+
       slides.forEach((_, index) => {
         const dot = document.createElement("button");
         dot.type = "button";
@@ -951,11 +957,26 @@ const CATEGORIES = [
         dot.classList.toggle("active", index === 0);
         dot.addEventListener("click", (event) => {
           event.stopPropagation();
-          current = index;
-          slides.forEach((slide, i) => slide.classList.toggle("active", i === current));
-          dots.querySelectorAll("button").forEach((item, i) => item.classList.toggle("active", i === current));
+          showSlide(index);
         });
         dots.appendChild(dot);
+      });
+
+      [
+        { direction: "previous", labelKey: "previousSlide", offset: -1, symbol: "‹" },
+        { direction: "next", labelKey: "nextSlide", offset: 1, symbol: "›" }
+      ].forEach(control => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = `collection-arrow collection-arrow-${control.direction}`;
+        button.dataset.i18nAriaLabel = control.labelKey;
+        button.setAttribute("aria-label", t(control.labelKey));
+        button.textContent = control.symbol;
+        button.addEventListener("click", event => {
+          event.stopPropagation();
+          showSlide(current + control.offset);
+        });
+        slider.appendChild(button);
       });
 
       slider.addEventListener("click", () => {
@@ -964,9 +985,7 @@ const CATEGORIES = [
       });
 
       setInterval(() => {
-        current = (current + 1) % slides.length;
-        slides.forEach((slide, i) => slide.classList.toggle("active", i === current));
-        dots.querySelectorAll("button").forEach((item, i) => item.classList.toggle("active", i === current));
+        showSlide(current + 1);
       }, 3500);
     });
 
@@ -990,6 +1009,31 @@ const CATEGORIES = [
         console.error("Could not change language:", error);
         showToast(t("languageLoadError"));
       });
+    });
+
+    const mobileNavToggle = document.getElementById("mobileNavToggle");
+    const siteHeader = document.querySelector("header");
+
+    function setMobileNavOpen(isOpen) {
+      siteHeader.classList.toggle("mobile-nav-open", isOpen);
+      mobileNavToggle.setAttribute("aria-expanded", String(isOpen));
+      mobileNavToggle.dataset.i18nAriaLabel = isOpen ? "closeMenu" : "openMenu";
+      mobileNavToggle.setAttribute("aria-label", t(mobileNavToggle.dataset.i18nAriaLabel));
+    }
+
+    mobileNavToggle.addEventListener("click", () => {
+      setMobileNavOpen(mobileNavToggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    document.querySelectorAll("#navCategoryList a").forEach(link => {
+      link.addEventListener("click", () => setMobileNavOpen(false));
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && mobileNavToggle.getAttribute("aria-expanded") === "true") {
+        setMobileNavOpen(false);
+        mobileNavToggle.focus();
+      }
     });
 
     // Initial Render
