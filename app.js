@@ -161,11 +161,35 @@ const CATEGORIES = [
         "goldenturkish-bed.jpg","gollturkish-bed.jpeg","kingri-bed.jpeg","shahi-bed.jpeg",
         "turkish-brown-bed.jpeg","turkishdiamond-bed.jpeg",
         "vpolish-bed.jpeg","white-bed.jpeg","whitelite-bed.jpeg","blackpolish-bed.jpeg",
-        "bras-bed.jpeg","dillseti-bed (2).jpeg"
+        "bras-bed.jpeg","dillseti-bed (2).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.37 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.39 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.40 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.41 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.41 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.42 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.44 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.45 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.45 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.46 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.46 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.47 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.50 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.50 AM.jpeg"
       ],
       "Dining": [
         "4chairs-dining.jpeg","6chair-dinig.jpeg","8chair-fiberdining.jpeg",
-        "8chanyoti-dining.jpeg","akhroot-dining.jpeg","chanyot-dining.jpeg"
+        "8chanyoti-dining.jpeg","akhroot-dining.jpeg","chanyot-dining.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.11 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.12 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.13 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.13 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.14 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.16 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.17 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.17 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.20 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.31 AM.jpeg"
       ],
       "Chairs": [
         "goldenmotif-chair.jpeg","highbig-chair.jpeg","black-mootif-chair.jpeg",
@@ -175,7 +199,16 @@ const CATEGORIES = [
       "Tables": [
         "center-table.jpeg","table2.jpeg","table3.jpeg","table4.jpeg","table5.jpeg",
         "table6.jpeg","table9.jpeg","brown-table.jpeg","3.5-table.jpeg",
-        "goldsquare-table.jpeg","round-tableset.jpeg","square-table.jpeg","tea-troli.jpeg"
+        "goldsquare-table.jpeg","round-tableset.jpeg","square-table.jpeg","tea-troli.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.05 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.06 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.38 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.39 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.48 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.48 AM (2).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.48 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.49 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.49 AM.jpeg"
       ],
       "Jhola": [
         "single-jhola.jpeg","chanyoti-jhola.jpeg"
@@ -189,7 +222,7 @@ const CATEGORIES = [
       ]
     };
 
-    // Edit any amount here (PKR, before discount). The displayed price is always 20% lower.
+    // Set each product's customer-facing price here (PKR).
     const PRODUCT_BASE_PRICES = {
       "7black-sofa.jpeg": 176000,
       "7seater-sofa.jpeg": 181000,
@@ -296,7 +329,40 @@ const CATEGORIES = [
       "fiber-seti.jpeg": 66000,
       "golgen-ironstand.jpeg": 69500,
       "iron-stand.jpeg": 73000,
-      "selfie-mirror.jpeg": 41500
+      "selfie-mirror.jpeg": 41500,
+      "WhatsApp Image 2026-12-21 at 1.34.05 AM.jpeg": 24000,
+      "WhatsApp Image 2026-12-21 at 1.34.06 AM.jpeg": 27500,
+      "WhatsApp Image 2026-12-21 at 1.34.11 AM.jpeg": 260000,
+      "WhatsApp Image 2026-12-21 at 1.34.12 AM.jpeg": 260000,
+      "WhatsApp Image 2026-12-21 at 1.34.13 AM (1).jpeg": 260000,
+      "WhatsApp Image 2026-12-21 at 1.34.13 AM.jpeg": 260000,
+      "WhatsApp Image 2026-12-21 at 1.34.14 AM.jpeg": 260000,
+      "WhatsApp Image 2026-12-21 at 1.34.16 AM.jpeg": 300000,
+      "WhatsApp Image 2026-12-21 at 1.34.17 AM (1).jpeg": 300000,
+      "WhatsApp Image 2026-12-21 at 1.34.17 AM.jpeg": 300000,
+      "WhatsApp Image 2026-12-21 at 1.34.20 AM.jpeg": 300000,
+      "WhatsApp Image 2026-12-21 at 1.34.31 AM.jpeg": 300000,
+      "WhatsApp Image 2026-12-21 at 1.34.37 AM.jpeg": 350000,
+      "WhatsApp Image 2026-12-21 at 1.34.38 AM.jpeg": 45000,
+      "WhatsApp Image 2026-12-21 at 1.34.39 AM (1).jpeg": 65000,
+      "WhatsApp Image 2026-12-21 at 1.34.39 AM.jpeg": 350000,
+      "WhatsApp Image 2026-12-21 at 1.34.40 AM.jpeg": 390000,
+      "WhatsApp Image 2026-12-21 at 1.34.41 AM (1).jpeg": 390000,
+      "WhatsApp Image 2026-12-21 at 1.34.41 AM.jpeg": 390000,
+      "WhatsApp Image 2026-12-21 at 1.34.42 AM.jpeg": 390000,
+      "WhatsApp Image 2026-12-21 at 1.34.44 AM.jpeg": 390000,
+      "WhatsApp Image 2026-12-21 at 1.34.45 AM (1).jpeg": 350000,
+      "WhatsApp Image 2026-12-21 at 1.34.45 AM.jpeg": 350000,
+      "WhatsApp Image 2026-12-21 at 1.34.46 AM (1).jpeg": 350000,
+      "WhatsApp Image 2026-12-21 at 1.34.46 AM.jpeg": 350000,
+      "WhatsApp Image 2026-12-21 at 1.34.47 AM.jpeg": 350000,
+      "WhatsApp Image 2026-12-21 at 1.34.48 AM (1).jpeg": 60000,
+      "WhatsApp Image 2026-12-21 at 1.34.48 AM (2).jpeg": 60000,
+      "WhatsApp Image 2026-12-21 at 1.34.48 AM.jpeg": 120000,
+      "WhatsApp Image 2026-12-21 at 1.34.49 AM (1).jpeg": 60000,
+      "WhatsApp Image 2026-12-21 at 1.34.49 AM.jpeg": 120000,
+      "WhatsApp Image 2026-12-21 at 1.34.50 AM (1).jpeg": 250000,
+      "WhatsApp Image 2026-12-21 at 1.34.50 AM.jpeg": 250000
     };
 
     function makeExtraProducts(featuredProducts) {
@@ -315,7 +381,7 @@ const CATEGORIES = [
             "Jhola": ["Traditional Chanyoti Jhola","Classic Wooden Jhola"],
             "Other": ["Two-Door Wooden Almari","Classic Cupboard","Golden Carved Cupboard","Polished Two-Door Cupboard","Two-Door White Showcase","Three-Door Wooden Almari","Polished Three-Door Cupboard","Three-Door Showcase","Baby Wooden Cupboard","Designer Black Showcase","Corner Display Cabinet","Fiber Storage Cupboard","Classic Fiber Seti","Gold Iron Stand","Traditional Iron Stand","Designer Wall Mirror","Elegant Side Cabinet"]
           };
-          const title = nameSets[category][index] || `Premium ${category === "Sofas" ? "Sofa Set" : category === "Beds" ? "Bedroom Set" : category === "Dining" ? "Dining Set" : category === "Chairs" ? "Chair" : category === "Tables" ? "Table" : category === "Jhola" ? "Jhola" : "Furniture"}`;
+          const title = nameSets[category][index] || `Premium ${category} Design ${index + 1}`;
           id += 1;
           return {
             id,
@@ -332,18 +398,7 @@ const CATEGORIES = [
       );
     }
 
-    const DISCOUNT_PERCENT = 20;
-
-    function applyTwentyPercentDiscount(product) {
-      const beforePrice = product.price;
-      return {
-        ...product,
-        price: Math.round(beforePrice * (100 - DISCOUNT_PERCENT) / 100),
-        oldPrice: beforePrice
-      };
-    }
-
-    // Keep featured product descriptions here; set all base prices in PRODUCT_BASE_PRICES above.
+    // Keep featured product descriptions here; set all prices in PRODUCT_BASE_PRICES above.
     const FEATURED_PRODUCTS = [
       {
         id: 1,
@@ -360,8 +415,7 @@ const CATEGORIES = [
         title: "Mehhob Royal Bed",
         category: "Beds",
         finish: "Seasoned Wood • Rich Walnut Finish",
-        badge: "20% OFF",
-        badgeType: "sale",
+        badge: "Best Seller",
         dims: "78\" L × 72\" W × 44\" Headboard H",
         desc: "Royal carved bed set with a statement headboard, bedside tables, and matching dresser.",
         img: "bed-fullgolden.jpeg"
@@ -491,8 +545,7 @@ const CATEGORIES = [
         title: "Apple Bed Set",
         category: "Beds",
         finish: "Solid Sheesham • Honey Walnut",
-        badge: "20% OFF",
-        badgeType: "sale",
+        badge: "Best Seller",
         dims: "20\" L × 16\" D × 22\" H (Set of 2)",
         desc: "Elegant carved bed set with upholstered headboard and coordinated bedroom furniture.",
         img: "apple-bed.jpeg"
@@ -654,7 +707,7 @@ const CATEGORIES = [
       if (!Number.isFinite(basePrice) || basePrice <= 0) {
         throw new Error(`Missing valid base price for ${product.img}.`);
       }
-      return applyTwentyPercentDiscount({ ...product, price: basePrice });
+      return { ...product, price: basePrice };
     });
 
     let state = {
@@ -757,7 +810,6 @@ const CATEGORIES = [
             <div class="product-finish">${item.finish}</div>
             <div class="product-price-row">
               <span class="price-current">${formatPKR(item.price)}</span>
-              ${item.oldPrice ? `<span class="price-old">${formatPKR(item.oldPrice)}</span>` : ""}
             </div>
             <div class="product-actions">
               <button class="add-cart-btn" onclick="addToCart(${item.id})">${t("addToCart")}</button>
@@ -890,7 +942,6 @@ const CATEGORIES = [
       document.getElementById("qvTitle").textContent = p.title;
       document.getElementById("qvFinish").textContent = p.finish;
       document.getElementById("qvPrice").textContent = formatPKR(p.price);
-      document.getElementById("qvOldPrice").textContent = p.oldPrice ? formatPKR(p.oldPrice) : "";
       document.getElementById("qvDesc").textContent = p.desc;
       document.getElementById("qvDims").textContent = t("dimensions", { dimensions: p.dims });
       document.getElementById("qvWhatsApp").href = getWhatsAppProductUrl(p);
