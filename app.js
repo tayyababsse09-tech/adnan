@@ -149,10 +149,14 @@ const CATEGORIES = [
       "Sofas": [
         "anda-sofa.jpeg","bazofitting-sofa.jpeg","bazuphati-sofa.jpeg","brownkashti-sofa.jpeg",
         "bubble-sofa.jpeg","choti-hawkiL-sofa.jpeg","devan.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.13 AM.jpeg",
+
         "hawki-sofa.jpeg","kashti-sofa .jpeg","L-tachure-sofa.jpeg","muchtaj-sofa.jpeg",
         "seti-sofa.jpeg","sidadaba-sofa.jpeg","sidebox-sofa.jpeg","sidespace-sofa.jpeg",
         "sofa-cumbed.jpeg","7black-sofa.jpeg","7seater-sofa.jpeg","7seatergoll-sofa.jpeg",
-        "belly-sofa.jpeg","doubleD.jpeg","goobary-sofa.jpeg","laam-l-sofa.jpeg","laam-sofa.jpeg"
+        "belly-sofa.jpeg","doubleD.jpeg","goobary-sofa.jpeg","laam-l-sofa.jpeg","laam-sofa.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.05 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.49 AM.jpeg"
       ],
       "Beds": [
         "10polished-bed.jpeg","3polishblack-bed.jpeg","3poshish-bed.jpeg","bed-fullgolden.jpeg",
@@ -164,6 +168,8 @@ const CATEGORIES = [
         "bras-bed.jpeg","dillseti-bed (2).jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.37 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.39 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.48 AM (1).jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.48 AM (2).jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.40 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.41 AM (1).jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.41 AM.jpeg",
@@ -180,10 +186,11 @@ const CATEGORIES = [
       "Dining": [
         "4chairs-dining.jpeg","6chair-dinig.jpeg","8chair-fiberdining.jpeg",
         "8chanyoti-dining.jpeg","akhroot-dining.jpeg","chanyot-dining.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.06 AM.jpeg",
+        
         "WhatsApp Image 2026-12-21 at 1.34.11 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.12 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.13 AM (1).jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.13 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.14 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.16 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.17 AM (1).jpeg",
@@ -197,18 +204,12 @@ const CATEGORIES = [
         "mooda-chairs.jpeg","round-chair.jpeg"
       ],
       "Tables": [
+        "35-table.jpeg",
         "center-table.jpeg","table2.jpeg","table3.jpeg","table4.jpeg","table5.jpeg",
-        "table6.jpeg","table9.jpeg","brown-table.jpeg","3.5-table.jpeg",
+        "table6.jpeg","table9.jpeg","brown-table.jpeg",
         "goldsquare-table.jpeg","round-tableset.jpeg","square-table.jpeg","tea-troli.jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.05 AM.jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.06 AM.jpeg",
         "WhatsApp Image 2026-12-21 at 1.34.38 AM.jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.39 AM (1).jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.48 AM (1).jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.48 AM (2).jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.48 AM.jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.49 AM (1).jpeg",
-        "WhatsApp Image 2026-12-21 at 1.34.49 AM.jpeg"
+        "WhatsApp Image 2026-12-21 at 1.34.39 AM (1).jpeg"
       ],
       "Jhola": [
         "single-jhola.jpeg","chanyoti-jhola.jpeg"
@@ -218,7 +219,10 @@ const CATEGORIES = [
         "blackshow-case.jpeg","corner-caige.jpeg","selfie-mirror.jpeg","side-bras.jpeg",
         "2door-cupboard.jpeg","2door-golden-cupboard.jpeg","2doorpolish-cupboard.jpeg",
         "3doorpolish-cupboard.jpeg","baby-cupboard.jpeg","fiber-seti.jpeg",
-        "golgen-ironstand.jpeg","iron-stand.jpeg"
+        "golgen-ironstand.jpeg","iron-stand.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.48 AM.jpeg",
+        "WhatsApp Image 2026-12-21 at 1.34.49 AM (1).jpeg",
+
       ]
     };
 
@@ -305,6 +309,7 @@ const CATEGORIES = [
       "mooda-chairs.jpeg": 30000,
       "round-chair.jpeg": 50000,
       "3.5-table.jpeg": 55000,
+      "35-table.jpeg": 55000,
       "brown-table.jpeg": 70000,
       "center-table.jpeg": 70000,
       "goldsquare-table.jpeg": 25000,
@@ -316,9 +321,9 @@ const CATEGORIES = [
       "table5.jpeg": 40000,
       "table6.jpeg": 70000,
       "table9.jpeg": 110000,
-      "tea-troli.jpeg": 200000,
+      "tea-troli.jpeg": 20000,
       "chanyoti-jhola.jpeg": 300000,
-      "single-jhola.jpeg": 300000,
+      "single-jhola.jpeg": 30000,
       "2door-almari.jpeg": 25000,
       "2door-cupboard.jpeg": 60000,
       "2door-golden-cupboard.jpeg": 60000,
@@ -744,7 +749,7 @@ const CATEGORIES = [
             <img src="${cat.img}" alt="${t(cat.labelKey)}" width="800" height="600" loading="lazy" decoding="async" />
           </div>
           <div class="category-title">${t(cat.labelKey)}</div>
-          <div class="category-count">${t(`designCount_${cat.name}`, { count: Number.parseInt(cat.count, 10) })}</div>
+          <div class="category-count">${t(`designCount_${cat.name}`, { count: PRODUCTS.filter(product => product.category === cat.name).length })}</div>
         </div>
       `).join("");
     }
